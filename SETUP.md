@@ -1,6 +1,6 @@
 # Alternative Xbox 360 Aurora Homebrew Store
 
-A starter custom repository for Derf's Xbox 360 Homebrew Store Aurora script.
+My custom repository for Derf's Xbox 360 Homebrew Store Aurora script.
 
 ## Add to Aurora
 
@@ -27,7 +27,7 @@ You do not need GitHub Pages for this raw.githubusercontent.com address. If you 
 - **Do not overwrite `launch.ini` or the existing Nfinite Live plugin setup.** Back up `launch.ini` before changing DashLaunch plugins.
 - XboxInput is incompatible with HidDriver360. Check its developer instructions before enabling it.
 - The listed third-party downloads are linked to their original distributors. This repository does not host console binaries, commercial games, DLC or ROM files.
-- Download URLs were checked against published catalogues and GitHub release metadata, but **their operation from a real Xbox 360 has not been tested**; the XboxInput GitHub Releases link redirects and might not be followed by all script versions.
+- The download URLs were checked against published catalogues and GitHub release metadata, but **I have not tested every download on my Xbox 360**. GitHub Releases links may redirect and might not be followed by all script versions.
 - Use homebrew emulators with homebrew/public-domain or otherwise lawfully obtained game files.
 - Do not use trainer modifications in online multiplayer.
 
@@ -46,4 +46,4 @@ You do not need GitHub Pages for this raw.githubusercontent.com address. If you 
 - [ConsoleMods project catalogues](https://consolemods.org/wiki/File:ConsoleModsRepo.ini)
 - [XboxInput developer](https://github.com/bloxmaster0811/XboxInput)
 
-This is an initial curated collection. Additional trainers, emulators, skins, themes and plugins can be added after their direct download links and installation paths are checked.
+I maintain this curated collection. I may add further trainers, emulators, skins, themes and plugins once their direct download links and installation paths have been checked.
