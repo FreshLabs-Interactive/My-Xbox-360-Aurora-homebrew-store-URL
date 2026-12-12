@@ -1,6 +1,6 @@
 # Alternative-Xbox-360-Aurora-homebrew-store-URL
 
-Community-maintained repository URL for **Derf's Xbox 360 Homebrew Store Aurora script**, for modified Xbox 360 consoles that run homebrew.
+I maintain this alternative repository URL for **Derf's Xbox 360 Homebrew Store Aurora script**, for modified Xbox 360 consoles that run homebrew.
 
 ## Add this repo to Aurora
 
@@ -14,9 +14,9 @@ The index links to `controllers.ini`, `utilities.ini`, `trainers.ini`, `emulator
 
 ## XboxInput v1.4.2 — manual installation required
 
-XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/XboxInput)** and its upstream contributors. See the [original project credits and GPL-3.0 licence](https://github.com/bloxmaster0811/XboxInput) and the [official v1.4.2 release](https://github.com/bloxmaster0811/XboxInput/releases/tag/v1.4.2). This catalogue did not develop XboxInput.
+XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/XboxInput)** and its upstream contributors. See the [original project credits and GPL-3.0 licence](https://github.com/bloxmaster0811/XboxInput) and the [official v1.4.2 release](https://github.com/bloxmaster0811/XboxInput/releases/tag/v1.4.2). I did not develop XboxInput.
 
-> **Warning:** Direct installation of XboxInput through the Aurora Homebrew Store currently fails in our testing. Use the manual installation method below instead.
+> **Warning:** Direct installation of XboxInput through the Aurora Homebrew Store currently fails in my testing. Use the manual installation method below instead.
 
 1. On your PC, download [XboxInput v1.4.2](XboxInput-v1.4.2-Aurora.7z) and extract the archive.
 2. Transfer the extracted `XboxInput.xex` to the root of the console's internal hard drive (`Hdd1:\`) using a USB stick and Aurora's File Manager, or FTP from your PC.
@@ -24,17 +24,17 @@ XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/
 4. Save your DashLaunch configuration to the internal hard drive and restart the console.
 5. Connect a compatible controller using a USB data cable and test it in Aurora.
 
-The USB installation method has been tested successfully; FTP is an alternative file-transfer method. The cause of the Homebrew Store installation failure has not yet been confirmed.
+I successfully tested the USB installation method; FTP is an alternative file-transfer method. I have not yet confirmed the cause of the Homebrew Store installation failure.
 
 ### Compatibility note — Xbox Series X controller
 
-XboxInput v1.4.2 was successfully tested over USB for ordinary dashboard navigation, but it is not a complete replacement for an original Xbox 360 controller. In our testing with Freestyle Dash 3, some inputs did not work as expected: the avatar/profile sign-in option could be selected with an original Xbox 360 controller but not with the Series X controller. Powering on the console and using DashLaunch startup shortcuts with the Series X controller were also reported as problematic or unconfirmed.
+I successfully tested XboxInput v1.4.2 over USB for ordinary dashboard navigation, but I found that it was not a complete replacement for my original Xbox 360 controller. In my testing with Freestyle Dash 3, some inputs did not work as expected: I could select the avatar/profile sign-in option with my original Xbox 360 controller but not with my Series X controller. I have not confirmed reliable console power-on or DashLaunch startup shortcuts with my Series X controller.
 
-Keep an original Xbox 360 controller available for sign-in, startup and dashboard shortcuts. These are observations from one console setup, not a confirmed limitation of every controller or dashboard. Gameplay compatibility and the underlying cause have not been fully tested.
+I recommend keeping an original Xbox 360 controller available for sign-in, startup and dashboard shortcuts. These are my observations on my own console, not a confirmed limitation of every controller or dashboard. I have not fully tested gameplay compatibility or confirmed the underlying cause.
 
 ## Credits and reference sources
 
-**This repository did not create the featured software.** Every developer, contributor, community author, pack maintainer and original project retains full credit.
+**I did not create the featured software.** Every developer, contributor, community author, pack maintainer and original project retains full credit.
 
 - [**CREDITS.md**](CREDITS.md) — named original developer/maintainer attributions; credits for non-GitHub forums and archive compilers; unverified authors noted.
 - [**REFERENCES.md**](REFERENCES.md) — complete references, **including original GitHub repositories AND websites not on GitHub** (ConsoleMods, RealModScene, XPGamesaves, Digiex, GBAtemp and more).
