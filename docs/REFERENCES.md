@@ -88,3 +88,18 @@ These were discussed as possible **additional sources**, related tools, dependen
 3. Prefer upstream downloads over rehosting. **A source link alone is not a redistribution licence.**
 4. Don't place PC/Android applications, standalone DashLaunch plugin files, unsigned trainer loaders, or update-only packages into an Aurora one-click installer unless their complete installation method has been confirmed.
 5. This references index is **documentation only**. It does not add download entries, change launch.ini, alter the existing Nfinite Live/XBDM plugin slots, or include game/ROM/DLC binaries.
+
+## Additional native Xbox 360 release candidates
+
+I have identified these upstream console builds for possible future catalogue additions. These are reference links only, not tested Aurora one-click installations. I have not verified all archive contents or redistribution requirements. I will keep original licences and third-party notices when preparing packages.
+
+| Application | Original project / contributor | Release | Requirements / status |
+| --- | --- | --- | --- |
+| MoonX360 | [fransley2 and contributors](https://github.com/fransley2/MoonX360) | [v0.2.7](https://github.com/fransley2/MoonX360/releases/tag/v0.2.7) | Native Xbox 360 streaming client; needs Sunshine or Apollo on a host PC. GPL-3.0. |
+| Simple 360 Player | [HG-ERIK and contributors](https://github.com/HG-ERIK/simple360player) | [v0.2](https://github.com/HG-ERIK/simple360player/releases/tag/v0.2) | Local video player; GPL-3.0. |
+| XenonNow | [PrincessGhostface and contributors](https://github.com/PrincessGhostface/XenonNow) | [v0.1.9](https://github.com/PrincessGhostface/XenonNow/releases/tag/v0.1.9) | Use full installation ZIP; requires a GeForce NOW account. Unofficial client is not permitted by NVIDIA's terms. MIT for project code; separate dependency licences apply. |
+| Butterscotch | [radmanplays and upstream contributors](https://github.com/radmanplays/Butterscotch-360-xSDK) | [nightly-519f27e](https://github.com/radmanplays/Butterscotch-360-xSDK/releases/tag/nightly-519f27e) | GameMaker runner, not a standalone game; requires lawful game assets. AGPL-3.0. |
+| HomebrewStoreXEX | [EduDicaseGameplay and contributors](https://github.com/EduDicaseGameplay/HomebrewStoreXEX) | [v6.1-beta](https://github.com/EduDicaseGameplay/HomebrewStoreXEX/releases/tag/v6.1-beta) | Separate native store, distinct from xenosworks Homebrew App Store. Redistribution permissions not yet confirmed. |
+| Orbit | [noahjrc and contributors](https://github.com/noahjrc/Orbit) | [v0.9.7](https://github.com/noahjrc/Orbit/releases/tag/v0.9.7) | Optional launcher; test from Aurora without changing default dashboard. GPL-3.0. |
+
+360Health is already in my collected files; I will avoid duplicating personal installations. No PC-only tools, private-access services or additional DashLaunch-only plugins are included in this candidate list.
