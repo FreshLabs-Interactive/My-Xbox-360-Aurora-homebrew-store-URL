@@ -1,6 +1,6 @@
 # Credits and upstream sources
 
-This repository is an independently maintained **index** for Xbox 360 homebrew. **All credit for each application, emulator, trainer, plugin, and tool belongs to its original authors, project teams, maintainers, and upstream contributors.** Listing a file here does not mean this repository created it or owns its rights.
+I independently maintain this **index** for Xbox 360 homebrew. **All credit for each application, emulator, trainer, plugin, and tool belongs to its original authors, project teams, maintainers, and upstream contributors.** Listing a file here does not mean I created it or own its rights.
 
 The names below identify the **upstream source/release maintainer** where verified; they do **not** imply that the named account is the sole author. Follow each linked project's own README, licence, credits, notices and release notes for complete attribution. A file appearing in a shared Google Drive folder does not, by itself, prove that the file matches its upstream release. Checksums, permissions, and use on a console should be checked separately.
 
