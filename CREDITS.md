@@ -2,7 +2,7 @@
 
 This repository is an independently maintained **index** for Xbox 360 homebrew. **All credit for each application, emulator, trainer, plugin, and tool belongs to its original authors, project teams, maintainers, and upstream contributors.** Listing a file here does not mean this repository created it or owns its rights.
 
-The names below identify the **GitHub source/release maintainer** where verified; they do **not** imply that the named account is the sole author. Follow each linked project's own README, licence, credits, notices and release notes for complete attribution. A file appearing in a shared Google Drive folder does not, by itself, prove that the file matches its upstream release. Checksums, permissions, and use on a console should be checked separately.
+The names below identify the **upstream source/release maintainer** where verified; they do **not** imply that the named account is the sole author. Follow each linked project's own README, licence, credits, notices and release notes for complete attribution. A file appearing in a shared Google Drive folder does not, by itself, prove that the file matches its upstream release. Checksums, permissions, and use on a console should be checked separately.
 
 ## Files identified in the supplied homebrew collection
 
@@ -11,7 +11,7 @@ The names below identify the **GitHub source/release maintainer** where verified
 | `Harissa64-2.2.1.zip` | **kernel64** — Harissa64 project | [Harissa64 v2.2.1](https://github.com/kernel64/Harissa64/releases/tag/v2.2.1) |
 | `HarissaDC-0.5.1.zip` | **kernel64** — HarissaDC project | [HarissaDC v0.5.1](https://github.com/kernel64/HarissaDC/releases/tag/v0.5.1) |
 | `HarissaCube-0.1.0-beta.zip` | **kernel64** — HarissaCube project | [HarissaCube v0.1.0 beta](https://github.com/kernel64/HarissaCube/releases/tag/v0.1.0-beta) |
-| `Silverdash360-0.5.0.zip` | **Digiex** — Silverdash360 and its contributors | [Silverdash360 v0.5.0](https://github.com/Digiex/Silverdash360/releases/tag/v0.5.0) |
+| `Silverdash360-0.5.0.zip` | **jessenic** — creator identified by **Digiex**; Silverdash360 project and its contributors | [Silverdash360 v0.5.0](https://github.com/Digiex/Silverdash360/releases/tag/v0.5.0) and [Digiex original base package](https://digiex.net/threads/silverdash360-homebrew-xbox-360-dashboard.20103/) |
 | `Homebrew-App-Store-Xbox360-0.1.0.0.zip` | **xenosworks** — Homebrew App Store / xsdk contributors | [Homebrew App Store v0.1.0.0](https://github.com/xenosworks/homebrew-app-store/releases/tag/v0.1.0.0) |
 | `butterscotch.xex` | **radmanplays** — Butterscotch 360 project | [Butterscotch nightly 519f27e](https://github.com/radmanplays/Butterscotch-360-xSDK/releases/tag/nightly-519f27e) |
 | `tube360-v0.4.1-xbox360.7z`, `tube360.xex` | **revive360** — Tube360 project | [Tube360 v0.4.1](https://github.com/revive360/tube360/releases/tag/v0.4.1) |
@@ -44,6 +44,17 @@ The pre-existing Aurora Homebrew Store entries also deserve recognition:
 - **SNES360 patched:** original SNES360 authors and community patch contributors — exact patch credits should be read from upstream release materials.
 - **RetroArch 360:** Libretro project and contributing emulator-core authors — [Libretro](https://www.libretro.com/).
 - **Aurora Homebrew Store / catalogues:** Derf and the respective ConsoleMods catalogue contributors — [ConsoleMods Homebrew Store documentation](https://consolemods.org/wiki/Xbox_360:Homebrew_Store).
+
+## Community websites and original non-GitHub credits
+
+- **Derf** — original [ConsoleMods Homebrew Store](https://consolemods.org/wiki/Xbox_360:Homebrew_Store) Aurora script, plus ConsoleMods contributors who maintain hosted catalogues and homebrew packages. The hosted index is a **distributor**, not necessarily the creator of every item it contains.
+- **jessenic / Digiex** — original Silverdash360 project credit and [non-GitHub base-package distribution / installation information](https://digiex.net/threads/silverdash360-homebrew-xbox-360-dashboard.20103/).
+- **alex6587** — compiler/sharer of the 2021 [RealModScene trainer and save-editor collection](https://www.realmodscene.com/index.php?/topic/11302-treners-big-collection-and-save-editors/), with [Google Drive mirror](https://drive.google.com/drive/folders/1DPQgVGkSmo85J03Re14zgE1DhwmyXEbQ?usp=sharing) and [Yandex Disk mirror](https://disk.yandex.ru/d/g-zjrL2jsceF2w). **Individual trainer authors retain their credit.**
+- **Team XPG and individual trainer developers** — [XPGamesaves trainer forum](https://www.xpgamesaves.com/forums/jtag-rgh-trainers.389/) and [TeamXPG Archive Collection](https://www.xpgamesaves.com/resources/teamxpg-archive-collection.5308/). Examples from the threads reviewed: **FOXHOUND** (Spider-Man Web of Shadows standalone trainer, posted by dev), **NERCORE** (James Bond Blood Stone and Singularity trainers, posted by NaCLy AF and TATAO), **S373NSINSH4CK3R** (Advanced Warfare TU3 +6 trainer, with help acknowledged to Losparo and Mr Goldgiver).
+- **GBAtemp community** — [JTAG/RGH trainer preservation discussion](https://gbatemp.net/threads/collection-of-trainers-for-jtag-rgh.647766/), useful for discovery, **not** proof that all linked binaries originate from their stated authors.
+- **Libretro and emulator-core contributors** — original project documentation at [Libretro](https://www.libretro.com/), in addition to the distribution packages on ConsoleMods.
+
+**All GitHub repositories, non-GitHub websites, forum release threads, and research references are linked in [REFERENCES.md](REFERENCES.md).** A forum archive, mirror, or community compiler is not automatically the original developer.
 
 ## Respect for authors and licences
 
