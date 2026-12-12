@@ -26,6 +26,12 @@ XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/
 
 The USB installation method has been tested successfully; FTP is an alternative file-transfer method. The cause of the Homebrew Store installation failure has not yet been confirmed.
 
+### Compatibility note — Xbox Series X controller
+
+XboxInput v1.4.2 was successfully tested over USB for ordinary dashboard navigation, but it is not a complete replacement for an original Xbox 360 controller. In our testing with Freestyle Dash 3, some inputs did not work as expected: the avatar/profile sign-in option could be selected with an original Xbox 360 controller but not with the Series X controller. Powering on the console and using DashLaunch startup shortcuts with the Series X controller were also reported as problematic or unconfirmed.
+
+Keep an original Xbox 360 controller available for sign-in, startup and dashboard shortcuts. These are observations from one console setup, not a confirmed limitation of every controller or dashboard. Gameplay compatibility and the underlying cause have not been fully tested.
+
 ## Credits and reference sources
 
 **This repository did not create the featured software.** Every developer, contributor, community author, pack maintainer and original project retains full credit.
