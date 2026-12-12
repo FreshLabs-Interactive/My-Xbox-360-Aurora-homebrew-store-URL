@@ -12,6 +12,18 @@ https://raw.githubusercontent.com/mfuery786/Alternative-Xbox-360-Aurora-homebrew
 
 The index links to `controllers.ini`, `utilities.ini`, `trainers.ini`, `emulators.ini` and the existing ConsoleMods dashboard and scripts menus.
 
+## XboxInput v1.4.2 — manual installation required
+
+> **Warning:** Direct installation of XboxInput through the Aurora Homebrew Store currently fails in our testing. Use the manual installation method below instead.
+
+1. On your PC, download [XboxInput v1.4.2](XboxInput-v1.4.2-Aurora.7z) and extract the archive.
+2. Transfer the extracted `XboxInput.xex` to the root of the console's internal hard drive (`Hdd1:\`) using a USB stick and Aurora's File Manager, or FTP from your PC.
+3. Back up your existing `launch.ini`. In DashLaunch, open Plugins and select an unused plugin slot (for example, plugin 3 if it is free). Point it to `Hdd1:\XboxInput.xex`. Do not overwrite an occupied slot.
+4. Save your DashLaunch configuration to the internal hard drive and restart the console.
+5. Connect a compatible controller using a USB data cable and test it in Aurora.
+
+The USB installation method has been tested successfully; FTP is an alternative file-transfer method. The cause of the Homebrew Store installation failure has not yet been confirmed.
+
 ## Credits and reference sources
 
 **This repository did not create the featured software.** Every developer, contributor, community author, pack maintainer and original project retains full credit.
