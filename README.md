@@ -14,6 +14,8 @@ The index links to `controllers.ini`, `utilities.ini`, `trainers.ini`, `emulator
 
 ## XboxInput v1.4.2 — manual installation required
 
+XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/XboxInput)** and its upstream contributors. See the [original project credits and GPL-3.0 licence](https://github.com/bloxmaster0811/XboxInput) and the [official v1.4.2 release](https://github.com/bloxmaster0811/XboxInput/releases/tag/v1.4.2). This catalogue did not develop XboxInput.
+
 > **Warning:** Direct installation of XboxInput through the Aurora Homebrew Store currently fails in our testing. Use the manual installation method below instead.
 
 1. On your PC, download [XboxInput v1.4.2](XboxInput-v1.4.2-Aurora.7z) and extract the archive.
