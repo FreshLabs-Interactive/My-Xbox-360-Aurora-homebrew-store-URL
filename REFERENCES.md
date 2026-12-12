@@ -1,6 +1,6 @@
 # Sources and references
 
-This is the **complete research reference index** for the currently discussed Xbox 360 Aurora Homebrew Store catalogue and the 23-file Google Drive collection. It includes original GitHub repositories **and non-GitHub websites**. The project owners, contributors, forum posters, and archive collectors retain their own credits; simply being listed here does not make them authors of other people's work.
+This is my **research reference index** for the Xbox 360 Aurora Homebrew Store catalogue and the 23-file Google Drive collection. It includes original GitHub repositories **and non-GitHub websites**. The project owners, contributors, forum posters, and archive collectors retain their own credits; simply being listed here does not make them authors of other people's work.
 
 - [Author / contributor acknowledgements](CREDITS.md)
 - [Aurora repository setup](SETUP.md)
