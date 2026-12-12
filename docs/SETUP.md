@@ -26,7 +26,7 @@ You do not need GitHub Pages for this raw.githubusercontent.com address. If you 
 
 - **Do not overwrite `launch.ini` or the existing Nfinite Live plugin setup.** Back up `launch.ini` before changing DashLaunch plugins.
 - XboxInput is incompatible with HidDriver360. Check its developer instructions before enabling it.
-- The listed third-party downloads are linked to their original distributors. This repository does not host console binaries, commercial games, DLC or ROM files.
+- The listed third-party downloads are linked to their original distributors. I host selected homebrew archives in the [packages folder](../packages/), but no commercial games, DLC or ROM files.
 - The download URLs were checked against published catalogues and GitHub release metadata, but **I have not tested every download on my Xbox 360**. GitHub Releases links may redirect and might not be followed by all script versions.
 - Use homebrew emulators with homebrew/public-domain or otherwise lawfully obtained game files.
 - Do not use trainer modifications in online multiplayer.

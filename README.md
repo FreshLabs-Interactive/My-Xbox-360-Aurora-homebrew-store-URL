@@ -18,7 +18,7 @@ XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/
 
 > **Warning:** Direct installation of XboxInput through the Aurora Homebrew Store currently fails in my testing. Use the manual installation method below instead.
 
-1. On your PC, download [XboxInput v1.4.2](XboxInput-v1.4.2-Aurora.7z) and extract the archive.
+1. On your PC, download [XboxInput v1.4.2](packages/controllers/XboxInput-v1.4.2-Aurora.7z) and extract the archive.
 2. Transfer the extracted `XboxInput.xex` to the root of the console's internal hard drive (`Hdd1:\`) using a USB stick and Aurora's File Manager, or FTP from your PC.
 3. Back up your existing `launch.ini`. In DashLaunch, open Plugins and select an unused plugin slot (for example, plugin 3 if it is free). Point it to `Hdd1:\XboxInput.xex`. Do not overwrite an occupied slot.
 4. Save your DashLaunch configuration to the internal hard drive and restart the console.
@@ -32,13 +32,20 @@ I successfully tested XboxInput v1.4.2 over USB for ordinary dashboard navigatio
 
 I recommend keeping an original Xbox 360 controller available for sign-in, startup and dashboard shortcuts. These are my observations on my own console, not a confirmed limitation of every controller or dashboard. I have not fully tested gameplay compatibility or confirmed the underlying cause.
 
+## Repository layout
+
+- [`packages/apps/`](packages/apps/) — application archives.
+- [`packages/controllers/`](packages/controllers/) — controller plugin archives.
+- [`docs/`](docs/) — setup guide, credits and references.
+- The main and category INI files remain in the repository root to preserve the existing store URLs.
+
 ## Credits and reference sources
 
 **I did not create the featured software.** Every developer, contributor, community author, pack maintainer and original project retains full credit.
 
-- [**CREDITS.md**](CREDITS.md) — named original developer/maintainer attributions; credits for non-GitHub forums and archive compilers; unverified authors noted.
-- [**REFERENCES.md**](REFERENCES.md) — complete references, **including original GitHub repositories AND websites not on GitHub** (ConsoleMods, RealModScene, XPGamesaves, Digiex, GBAtemp and more).
-- [**SETUP.md**](SETUP.md) — installation details, compatibility warnings and licence/redistribution notes.
+- [**CREDITS.md**](docs/CREDITS.md) — named original developer/maintainer attributions; credits for non-GitHub forums and archive compilers; unverified authors noted.
+- [**REFERENCES.md**](docs/REFERENCES.md) — complete references, **including original GitHub repositories AND websites not on GitHub** (ConsoleMods, RealModScene, XPGamesaves, Digiex, GBAtemp and more).
+- [**SETUP.md**](docs/SETUP.md) — installation details, compatibility warnings and licence/redistribution notes.
 
 Community mirrors such as [the Google Drive homebrew collection](https://drive.google.com/drive/folders/1xheK3JikYmvre3bs7eFpNXEDBoWwZ1jJ) and [alex6587's RealModScene collection](https://www.realmodscene.com/index.php?/topic/11302-treners-big-collection-and-save-editors/) are preservation/discovery sources, **not evidence of authorship**. Same-name files are not necessarily byte-identical to official releases.
 
