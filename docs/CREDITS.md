@@ -4,6 +4,10 @@ I independently maintain this **index** for Xbox 360 homebrew. **All credit for 
 
 The names below identify the **upstream source/release maintainer** where verified; they do **not** imply that the named account is the sole author. Follow each linked project's own README, licence, credits, notices and release notes for complete attribution. A file appearing in a shared Google Drive folder does not, by itself, prove that the file matches its upstream release. Checksums, permissions, and use on a console should be checked separately.
 
+## Alternative repository creator and maintainer
+
+**[Michael Fuery](https://github.com/mfuery786)** — creator and maintainer of this alternative Aurora Homebrew Store repository and its catalogue. Credit for the original Aurora script and all listed software remains with their respective developers and contributors.
+
 ## Files identified in the supplied homebrew collection
 
 | File(s) in collection | Project / source credited | Official project or release |
@@ -35,6 +39,7 @@ The names below identify the **upstream source/release maintainer** where verifi
 
 The pre-existing Aurora Homebrew Store entries also deserve recognition:
 
+- **Viper Reignited Multi-Trainer:** Tiger-Fury and contributors — credited in `trainers.ini`; developer channel: [Tiger-Fury](https://www.youtube.com/@tigerfury). Attribution is based on the current catalogue entry.
 - **XPG Chameleon:** Team XPG — [ConsoleMods package reference](https://consolemods.org/wiki/File:XPG_Chameleon.7z).
 - **XboxInput:** bloxmaster0811 — [project source](https://github.com/bloxmaster0811/XboxInput).
 - **GamePad 36ster:** Mr.SuS.60 — credited in `utilities.ini`.
