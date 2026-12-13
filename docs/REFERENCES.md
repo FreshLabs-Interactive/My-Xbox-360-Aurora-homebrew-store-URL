@@ -103,3 +103,12 @@ I have identified these upstream console builds for possible future catalogue ad
 | Orbit | [noahjrc and contributors](https://github.com/noahjrc/Orbit) | [v0.9.7](https://github.com/noahjrc/Orbit/releases/tag/v0.9.7) | Optional launcher; test from Aurora without changing default dashboard. GPL-3.0. |
 
 360Health is already in my collected files; I will avoid duplicating personal installations. No PC-only tools, private-access services or additional DashLaunch-only plugins are included in this candidate list.
+
+## Offline trainer collections — original downloads
+
+I recommend downloading these collections directly from their original release pages. I credit StonedModder as the archive curator and the individual developers as the authors of their respective trainers.
+
+- **StonedModder Aurora Trainer Pack 1.0.1:** [original release](https://github.com/StonedModder/Aurora-JTAG-RGH-Trainer-Pack-Repository/releases/tag/1.0.1) · [official ZIP](https://github.com/StonedModder/Aurora-JTAG-RGH-Trainer-Pack-Repository/releases/download/1.0.1/Aurora-JTAG-RGH-Trainer-Pack-Repository.zip) · [compatibility discussion](https://github.com/StonedModder/Aurora-JTAG-RGH-Trainer-Pack-Repository/issues/1). The upstream list reports 561 game entries, including repeated titles. Extract into the existing Aurora installation, preserving the trainer directory layout. Back up existing trainers first. Some trainers require a particular Title Update; others work only when updates are disabled. Disable rather than delete updates when testing. Offline single-player use only.
+- **Tiger-Fury Viper v0.1.0:** [original release](https://github.com/Tiger-Fury/RGH-Jtag-Trainers-and-Xenia-Canary-Game-Plugins/releases/tag/0.1.0) · [native Xbox RGH ZIP](https://github.com/Tiger-Fury/RGH-Jtag-Trainers-and-Xenia-Canary-Game-Plugins/releases/download/0.1.0/Xbox.RGH.zip). Credit Tiger-Fury and the original contributors. Use the console build, not the Xenia archive. Offline single-player use only.
+
+I have prepared private-test archives separately, but I have not established permission to redistribute the original collections publicly or verified an Aurora one-click installation. These are therefore upstream download references, not new installable entries in trainers.ini.
