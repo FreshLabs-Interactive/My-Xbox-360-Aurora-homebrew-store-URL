@@ -16,6 +16,19 @@ https://raw.githubusercontent.com/mfuery786/Alternative-Xbox-360-Aurora-homebrew
 
 The index links to `controllers.ini`, `utilities.ini`, `trainers.ini`, `emulators.ini` and the existing ConsoleMods dashboard and scripts menus.
 
+## Troubleshooting — applications installing in the wrong folder
+
+If homebrew applications are being installed into `Hdd1:\Mod Menus\` or another unexpected folder instead of `Hdd1:\Apps\`, check the Script Data assignments in Aurora:
+
+1. From Aurora's main screen, press **Start** and open **Content > Manage Paths**.
+2. Select `Hdd1:\Apps\` and set **Script Data** to **Applications**.
+3. Set **Script Data** to **None** for other scan paths incorrectly assigned to Applications, such as Mod Menus or a separate DashLaunch folder. Leave the scan paths and existing files intact.
+4. Save the settings and reopen the Homebrew Store. Check the destination displayed before confirming a download.
+
+On my console, this corrected the displayed installation destination for 360DiscScan to `Hdd1:\Apps\DiscScan\360DiskScan.xex`. The destination was verified in the store's confirmation dialog; this does not establish that the application itself installs or runs successfully.
+
+Changing these settings does not move previously downloaded files. Back up existing application folders before relocating them, and check that they work in the new location before removing old copies.
+
 ## XboxInput v1.4.2 — manual installation required
 
 XboxInput is maintained by **[bloxmaster0811](https://github.com/bloxmaster0811/XboxInput)** and its upstream contributors. See the [original project credits and GPL-3.0 licence](https://github.com/bloxmaster0811/XboxInput) and the [official v1.4.2 release](https://github.com/bloxmaster0811/XboxInput/releases/tag/v1.4.2). I did not develop XboxInput.
