@@ -42,6 +42,16 @@ I recommend keeping an original Xbox 360 controller available for sign-in, start
 - [`packages/controllers/`](packages/controllers/) — controller plugin archives.
 - [`docs/`](docs/) — setup guide, credits and references.
 - The main and category INI files remain in the repository root to preserve the existing store URLs.
+  
+Issues, Feedback and Support
+
+If you encounter any issues, installation problems or broken download links, please report them through the "Issues tab" (https://github.com/mfuery786/Alternative-Xbox-360-Aurora-homebrew-store-URL/issues).
+
+Questions, feedback and suggestions for future improvements are welcome.
+
+If you are an original developer, author or contributor and have not been credited correctly, or your credit is missing, please let me know through the Issues tab so I can correct it.
+
+All original developers and contributors deserve proper recognition for their work.
 
 ## Credits and reference sources
 
