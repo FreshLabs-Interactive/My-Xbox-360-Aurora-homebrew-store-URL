@@ -83,3 +83,11 @@ Community mirrors such as [the Google Drive homebrew collection](https://drive.g
 - Linking upstream source does not necessarily permit public redistribution of a binary; check its own licence.
 - DashLaunch plugins can require manual setup. Do not overwrite an existing `launch.ini` or stealth-server plugin configuration.
 - New discoveries documented in the references **are not automatically available for download** until their package format, source and installation path are checked.
+
+## Physical console testing
+
+- [NOVA WebUI — physical console test](docs/testing/nova/README.md)
+
+
+
+
