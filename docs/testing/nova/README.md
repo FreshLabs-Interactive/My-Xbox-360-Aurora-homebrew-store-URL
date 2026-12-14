@@ -38,3 +38,7 @@ RAM: 203.83 MiB used, 308.17 MiB free, 512 MiB total. These readings are a snaps
 
 Only permanently redacted copies should be published. Console keys, account credentials, console serial and ID, and local network identifiers must not appear. No original screenshots or private configuration files are included in this documentation.
 
+## Test screenshots
+
+[Download redacted NOVA WebUI screenshots](NOVA-redacted-screenshots.zip)
+
