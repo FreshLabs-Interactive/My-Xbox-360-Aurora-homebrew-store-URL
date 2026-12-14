@@ -4,7 +4,7 @@ Created and maintained by **[Michael Fuery](https://github.com/mfuery786)**.
 
 I maintain this alternative repository URL for **Derf's Xbox 360 Homebrew Store Aurora script**, for modified Xbox 360 consoles that run homebrew.
 
-![Screenshot](image-1797173099594.jpg)
+![Screenshot](docs/images/image-1797173099594.jpg)
 
 ## Add this repo to Aurora
 
