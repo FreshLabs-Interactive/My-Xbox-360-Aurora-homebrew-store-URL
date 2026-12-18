@@ -1,6 +1,6 @@
 # Alternative-Xbox-360-Aurora-homebrew-store-URL
 
-Created and maintained by **[Michael Fuery](https://github.com/mfuery786)**.
+Created and maintained by **[FreshLabs Interactive](https://https://github.com/FreshLabs-Interactive)**.
 
 I maintain this alternative repository URL for **Derf's Xbox 360 Homebrew Store Aurora script**, for modified Xbox 360 consoles that run homebrew.
 
