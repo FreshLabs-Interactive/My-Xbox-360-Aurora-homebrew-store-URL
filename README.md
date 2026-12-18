@@ -11,7 +11,7 @@ I maintain this alternative repository URL for **Derf's Xbox 360 Homebrew Store 
 Enter the main index URL in the Aurora Homebrew Store:
 
 ```text
-https://raw.githubusercontent.com/mfuery786/Alternative-Xbox-360-Aurora-homebrew-store-URL/main/repository.ini
+https://raw.githubusercontent.com/FreshLabs-Interactive/My-Xbox-360-Aurora-homebrew-store-URL/main/repository.ini
 ```
 
 The index links to `controllers.ini`, `utilities.ini`, `trainers.ini`, `emulators.ini` and the existing ConsoleMods dashboard and scripts menus.
@@ -58,7 +58,7 @@ I recommend keeping an original Xbox 360 controller available for sign-in, start
   
 Issues, Feedback and Support
 
-If you encounter any issues, installation problems or broken download links, please report them through the "Issues tab" (https://github.com/mfuery786/Alternative-Xbox-360-Aurora-homebrew-store-URL/issues).
+If you encounter any issues, installation problems or broken download links, please report them through the "Issues tab" (https://github.com/FreshLabs-Interactive/My-Xbox-360-Aurora-homebrew-store-URL/issues).
 
 Questions, feedback and suggestions for future improvements are welcome.
 
